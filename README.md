@@ -115,34 +115,12 @@ const firebaseConfig = {
 };
 ```
 
-> ⚠️ **Never expose sensitive keys in public repositories**
-
----
-
 ## 💡 How It Works
 
 1. Users authenticate securely using Firebase Auth
 2. Data is fetched and stored in Cloud Firestore
 3. Real‑time updates ensure instant sync
 4. Firebase Hosting serves the application efficiently
-
----
-
-## 🌐 Deployment
-
-Deploy your project using Firebase Hosting:
-
-```bash
-firebase login
-firebase init
-firebase deploy
-```
-
-Your app will be live at:
-
-```
-https://<your-project-id>.web.app
-```
 
 ---
 
@@ -176,10 +154,4 @@ This project is licensed under the **MIT License**.
 ## 👤 Author
 
 **Kanak Dharamthok**
-AI & ML Enthusiast | Firebase Developer
-
-📌 *Project developed using Firebase Studio*
-
----
-
-> ⭐ If you like this project, don’t forget to star it and share it!
+AI & ML Enthusiast
