@@ -61,10 +61,11 @@ Campus Mitra is not just an app — it’s a step toward **digital transformatio
 | Layer       | Technology              |
 | ----------- | ----------------------- |
 | Development | **Firebase Studio**     |
-| Frontend    | HTML, CSS, JavaScript   |
+| Frontend    | HTML, Tailwind, TypeScript   |
 | Backend     | Supabase       |
+| Framework    | Next.JS       |
 | Database    | Supabase       |
-| Auth        | Supabase Authentication |
+| Auth        | Supabase Authentication - JWT(SHA-256) |
 | Hosting     | Netlify Hosting        |
 
 ---
@@ -75,16 +76,16 @@ Campus Mitra is not just an app — it’s a step toward **digital transformatio
 2. Data is fetched and stored in Supabase.
 3. Real‑time updates ensure instant sync.
 4. Netlify Hosting serves the application efficiently.
-
+0
 ---
 
 ## 🛠 Future Enhancements
 
-* 📆 Event Management System
-* 📚 Study Resources Section
-* 🔔 Push Notifications
-* 🧠 AI‑based Campus Assistant
-* 📊 Admin Dashboard
+1. Rolebase Application will get added.
+2. OTP service will get added using recent for authentication.
+3. We will use AI model in order to increase communication between students, and alumni.
+4. We will also add alumni tracking so that their job updations, achievements get reflected in map.
+5. We will make app application.
 
 ---
 
@@ -102,10 +103,3 @@ Contributions are welcome! 🎉
 ## 📄 License
 
 This project is licensed under the **MIT License**.
-
----
-
-## 👤 Author
-
-**Kanak Dharamthok**
-AI & ML Enthusiast
