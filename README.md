@@ -62,65 +62,19 @@ Campus Mitra is not just an app — it’s a step toward **digital transformatio
 | ----------- | ----------------------- |
 | Development | **Firebase Studio**     |
 | Frontend    | HTML, CSS, JavaScript   |
-| Backend     | Firebase Services       |
-| Database    | Cloud Firestore         |
-| Auth        | Firebase Authentication |
-| Hosting     | Firebase Hosting        |
+| Backend     | Supabase       |
+| Database    | Supabase       |
+| Auth        | Supabase Authentication |
+| Hosting     | Netlify Hosting        |
 
 ---
-
-## 📸 Project Preview
-
-> 🎥 This project was developed and tested inside **Firebase Studio**.
-> A walkthrough video demonstrates the project structure, UI flow, and Firebase integration.
-
-*(Add screenshots or GIFs here for better presentation)*
-
----
-
-## 🚀 Getting Started
-
-### 🔹 Prerequisites
-
-* Google Account
-* Firebase Project
-* Modern Web Browser
-
----
-
-### 📂 Project Setup
-
-1. Open **Firebase Studio**
-2. Import or create a new Firebase project
-3. Enable required Firebase services:
-
-   * Authentication
-   * Firestore Database
-   * Hosting (optional)
-
----
-
-## ⚙️ Firebase Configuration
-
-Make sure your Firebase configuration is correctly set:
-
-```js
-const firebaseConfig = {
-  apiKey: "YOUR_API_KEY",
-  authDomain: "YOUR_AUTH_DOMAIN",
-  projectId: "YOUR_PROJECT_ID",
-  storageBucket: "YOUR_STORAGE_BUCKET",
-  messagingSenderId: "YOUR_SENDER_ID",
-  appId: "YOUR_APP_ID"
-};
-```
 
 ## 💡 How It Works
 
-1. Users authenticate securely using Firebase Auth
-2. Data is fetched and stored in Cloud Firestore
-3. Real‑time updates ensure instant sync
-4. Firebase Hosting serves the application efficiently
+1. Users authenticate securely using Supabase Auth.
+2. Data is fetched and stored in Supabase.
+3. Real‑time updates ensure instant sync.
+4. Netlify Hosting serves the application efficiently.
 
 ---
 
